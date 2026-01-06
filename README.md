@@ -87,4 +87,19 @@ Utilizo IA como **ferramenta estratégica**, não como atalho:
 ---
 
 ## 📂 Estrutura do Repositório
+📁 mapa-habilidades-dio
+┗ 📄 README.md
+
+
+---
+
+## ✅ Conclusão
+
+Este Mapa de Habilidades representa meu posicionamento atual como profissional de TI: **técnico, analítico, orientado a soluções e com visão de negócio**.
+
+Estou em constante evolução, buscando aplicar tecnologia de forma prática para resolver problemas reais.
+
+---
+
+📎 **Entrega realizada conforme orientação da DIO.**
 
